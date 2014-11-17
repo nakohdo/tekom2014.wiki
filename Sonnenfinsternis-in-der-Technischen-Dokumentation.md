@@ -8,6 +8,7 @@
 ### Javadoc
 - [Javadoc Tool](http://www.oracle.com/technetwork/java/javase/documentation/index-jsp-135444.html)
 - [How to Write Doc Comments for the Javadoc Tool](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#annotations)
+- [JSweeper](http://sourceforge.net/projects/jsweeper/)
 
 ### Mylyn WikiText
 - [Eclipse Mylyn](http://eclipse.org/mylyn/)
