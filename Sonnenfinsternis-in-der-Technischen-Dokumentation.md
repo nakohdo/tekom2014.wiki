@@ -1,4 +1,4 @@
-# Eclipse-basierte Tools für die Software-Dokumentation
+### Eclipse-basierte Tools für die Software-Dokumentation
 ![Eclipse-Logo](http://eclipse.org/eclipse.org-common/themes/solstice/public/images/logo/eclipse-800x188.png)
 ## Warum Eclipse?
 - http://eclipse.org
