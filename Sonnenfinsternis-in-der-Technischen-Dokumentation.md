@@ -32,11 +32,9 @@
 - [formalmind Studio](http://formalmind.com/de/studio)
 
 ## Literaturtipps
-
+![Eclipse kurz & gut (O'Reilly)](http://www.oreilly.de/catalog/covers/eclipsepg3ger.s.gif) ![Lars Vogel: Eclipse IDE Tutorial](http://www.vogella.com/img/books/mini/150x200xeclipseide_book.png.pagespeed.ic.XaCl4yrKoI.png)
 - Ed Burnette, Jörg Staudemeyer: [Eclipse IDE kurz & gut](http://www.oreilly.de/catalog/search.html?SESSION=13100000_0b8ec18f3d1acf50;DUE=index;NO=0), O’Reilly, 3. Auflage 2013 
-![Eclipse kurz & gut (O'Reilly)](http://www.oreilly.de/catalog/covers/eclipsepg3ger.s.gif)
 - Lars Vogel: [Eclipse IDE - Tutorial ](http://www.vogella.com/tutorials/Eclipse/article.html) (April 2013)
-![Lars Vogel: Eclipse IDE Tutorial](http://www.vogella.com/img/books/mini/150x200xeclipseide_book.png.pagespeed.ic.XaCl4yrKoI.png)
 
 - Ron Wheeler: [Using Eclipse to edit and publish DITA documentation](http://blog.artifact-software.com/tech/?p=206) (November 2013)
 - Ron Wheeler: [Adding DITA to Eclipse](http://blog.artifact-software.com/tech/?p=220) (Juni 2014)
