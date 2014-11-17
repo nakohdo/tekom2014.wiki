@@ -20,6 +20,7 @@
 - [DITA Conversion using Ant](http://help.eclipse.org/luna/topic/org.eclipse.mylyn.wikitext.help.ui/help/Markup-Generation.html?cp=41_1_3_2_2#DITA)
 
 ## Rein in Eclipse
+- [oXygen XML Editor - Output Formats](http://www.oxygenxml.com/doc/ug-author/#topics/transformation-output-formats.html)
 
 ## Außerhalb von Eclipse
 
