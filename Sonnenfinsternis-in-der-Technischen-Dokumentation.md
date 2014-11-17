@@ -10,8 +10,8 @@
 - [How to Write Doc Comments for the Javadoc Tool](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#annotations)
 
 ### Mylyn WikiText
-- http://eclipse.org/mylyn/
-- http://projects.eclipse.org/projects/mylyn.docs
+- [Eclipse Mylyn](http://eclipse.org/mylyn/)
+- [Mylyn Docs](http://projects.eclipse.org/projects/mylyn.docs)
 - [Mylyn WikiText User Guide](http://help.eclipse.org/luna/topic/org.eclipse.mylyn.wikitext.help.ui/help/Mylyn%20WikiText%20User%20Guide.html?cp=41_1)
 
 
