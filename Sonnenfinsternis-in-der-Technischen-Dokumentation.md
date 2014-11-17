@@ -24,5 +24,7 @@
 - [Eclipse - The dropins folder and supported file layouts](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.mylyn.wikitext.help.ui%2Fhelp%2FMylyn+WikiText+User+Guide.html&cp=41_1)
 
 ## Außerhalb von Eclipse
+- [IBM Information Architecture Workbench](https://www14.software.ibm.com/webapp/iwm/web/preLogin.do?lang=en_US&source=swg-iiaw) (kostenlose Registrierung erforderlich)
+- [IBM developerWorks - Information Architecture Workbench Forum](https://www.ibm.com/developerworks/community/forums/html/forum?id=11111111-0000-0000-0000-000000000822)
 
 ## Literaturtipps
