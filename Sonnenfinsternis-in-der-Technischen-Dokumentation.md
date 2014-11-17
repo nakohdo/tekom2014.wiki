@@ -20,7 +20,8 @@
 - [DITA Conversion using Ant](http://help.eclipse.org/luna/topic/org.eclipse.mylyn.wikitext.help.ui/help/Markup-Generation.html?cp=41_1_3_2_2#DITA)
 
 ## Rein in Eclipse
-- [oXygen XML Editor - Output Formats](http://www.oxygenxml.com/doc/ug-author/#topics/transformation-output-formats.html)
+- [oXygen XML Editor - Output formats](http://www.oxygenxml.com/doc/ug-author/#topics/transformation-output-formats.html)
+- [Eclipse - The dropins folder and supported file layouts](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.mylyn.wikitext.help.ui%2Fhelp%2FMylyn+WikiText+User+Guide.html&cp=41_1)
 
 ## Außerhalb von Eclipse
 
