@@ -15,11 +15,9 @@
 - [Mylyn Docs](http://projects.eclipse.org/projects/mylyn.docs)
 - [Mylyn WikiText User Guide](http://help.eclipse.org/luna/topic/org.eclipse.mylyn.wikitext.help.ui/help/Mylyn%20WikiText%20User%20Guide.html?cp=41_1)
 
+## Raus aus Eclipse
 - [Markup Generation](http://help.eclipse.org/luna/topic/org.eclipse.mylyn.wikitext.help.ui/help/Markup-Generation.html?cp=41_1_3)
 - [DITA Conversion using Ant](http://help.eclipse.org/luna/topic/org.eclipse.mylyn.wikitext.help.ui/help/Markup-Generation.html?cp=41_1_3_2_2#DITA)
-
-
-## Raus aus Eclipse 
 
 ## Rein in Eclipse
 
