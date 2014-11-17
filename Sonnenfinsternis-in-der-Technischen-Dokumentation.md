@@ -1,6 +1,8 @@
 # Eclipse-basierte Tools für die Software-Dokumentation
 
 ## Warum Eclipse?
+- http://eclipse.org
+- http://eclipse.org/downloads/
 
 ## In Eclipse
 ### Javadoc
