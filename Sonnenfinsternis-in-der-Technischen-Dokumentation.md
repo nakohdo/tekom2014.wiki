@@ -27,4 +27,7 @@
 - [IBM Information Architecture Workbench](https://www14.software.ibm.com/webapp/iwm/web/preLogin.do?lang=en_US&source=swg-iiaw) (kostenlose Registrierung erforderlich)
 - [IBM developerWorks - Information Architecture Workbench Forum](https://www.ibm.com/developerworks/community/forums/html/forum?id=11111111-0000-0000-0000-000000000822)
 
+- [Requirements Modelling Framework](http://www.eclipse.org/rmf/)
+- [formalmind Studio](http://formalmind.com/de/studio)
+
 ## Literaturtipps
