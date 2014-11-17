@@ -1,1 +1,1 @@
-(c) Frank Ralf - parson AG - 2014
+Copyright Frank Ralf - parson AG - 2014
