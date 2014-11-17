@@ -34,6 +34,7 @@
 ## Literaturtipps
 
 - Ed Burnette, Jörg Staudemeyer: [Eclipse IDE kurz & gut](http://www.oreilly.de/catalog/search.html?SESSION=13100000_0b8ec18f3d1acf50;DUE=index;NO=0), O’Reilly, 3. Auflage 2013
+![Eclipse kurz & gut (O'Reilly)](http://www.oreilly.de/catalog/covers/eclipsepg3ger.s.gif)
 - Lars Vogel: [Eclipse IDE - Tutorial ](http://www.vogella.com/tutorials/Eclipse/article.html) (April 2013)
 ![Lars Vogel: Eclipse IDE Tutorial](http://www.vogella.com/img/books/mini/150x200xeclipseide_book.png.pagespeed.ic.XaCl4yrKoI.png)
 
