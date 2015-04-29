@@ -19,6 +19,7 @@
 ## Raus aus Eclipse
 - [Markup Generation](http://help.eclipse.org/luna/topic/org.eclipse.mylyn.wikitext.help.ui/help/Markup-Generation.html?cp=41_1_3)
 - [DITA Conversion using Ant](http://help.eclipse.org/luna/topic/org.eclipse.mylyn.wikitext.help.ui/help/Markup-Generation.html?cp=41_1_3_2_2#DITA)
+- John Kelly: [DITA Tools Eclipse plugin](https://greenelk.github.io/dita-tools/) (April 2015)
 
 ## Rein in Eclipse
 - [oXygen XML Editor - Output formats](http://www.oxygenxml.com/doc/ug-author/#topics/transformation-output-formats.html)
@@ -39,4 +40,3 @@
 - Ron Wheeler: [Using Eclipse to edit and publish DITA documentation](http://blog.artifact-software.com/tech/?p=206) (November 2013)
 - Ron Wheeler: [Adding DITA to Eclipse](http://blog.artifact-software.com/tech/?p=220) (Juni 2014)
 - Ron Wheeler: [DITA in a software development environment](http://blog.artifact-software.com/tech/?p=222) (Juni 2014)
-
