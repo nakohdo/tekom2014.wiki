@@ -38,6 +38,8 @@
 https://www.oreilly.de/buecher/120109/9783955611538-eclipse-ide---kurz-%26-gut.html), O’Reilly, 3. Auflage 2013 
 - Lars Vogel: [Eclipse IDE - Tutorial ](http://www.vogella.com/tutorials/Eclipse/article.html) (April 2013)
 
-- Ron Wheeler: [Using Eclipse to edit and publish DITA documentation](http://blog.artifact-software.com/tech/?p=206) (November 2013)
-- Ron Wheeler: [Adding DITA to Eclipse](http://blog.artifact-software.com/tech/?p=220) (Juni 2014)
-- Ron Wheeler: [DITA in a software development environment](http://blog.artifact-software.com/tech/?p=222) (Juni 2014)
+- Ron Wheeler: 
+
+  - [Using Eclipse to edit and publish DITA documentation](http://blog.artifact-software.com/tech/?p=206) (November 2013)
+  - [Adding DITA to Eclipse](http://blog.artifact-software.com/tech/?p=220) (Juni 2014)
+  - [DITA in a software development environment](http://blog.artifact-software.com/tech/?p=222) (Juni 2014)
