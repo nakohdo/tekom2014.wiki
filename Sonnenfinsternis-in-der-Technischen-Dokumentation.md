@@ -23,7 +23,7 @@
 
 ## Rein in Eclipse
 - [oXygen XML Editor - Output formats](http://www.oxygenxml.com/doc/ug-author/#topics/transformation-output-formats.html)
-- [Eclipse - The dropins folder and supported file layouts](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.mylyn.wikitext.help.ui%2Fhelp%2FMylyn+WikiText+User+Guide.html&cp=41_1)
+- [Eclipse - The dropins folder and supported file layouts](https://help.eclipse.org/neon/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fmisc%2Fp2_dropins_format.html)
 
 ## Außerhalb von Eclipse
 - [IBM Information Architecture Workbench](https://www14.software.ibm.com/webapp/iwm/web/preLogin.do?lang=en_US&source=swg-iiaw) (kostenlose Registrierung erforderlich)
